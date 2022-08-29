@@ -1,7 +1,7 @@
 # Feature List
 Grimoire, a spell card deck-editor, is a website for anyone who has ever lost track of their spells playing Dungeons and Dragons. You can use this website to create decks of spells for your characters, either using standard Fifth Edition spells or by creating your own homebrew spells! 
 
-## New account creation, log in, log out, and demo login
+## 1. New account creation, log in, log out, and demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
 * Users can't use certain features without logging in (like creating homebrew spells and creating a spell deck).
