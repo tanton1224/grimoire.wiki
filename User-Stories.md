@@ -22,7 +22,9 @@
   * As a demo user I would like to be able to use the functions that a normal user would.
   
 ## Logout
-
+* As a logged in user, I want to log out via an easy to find log out button on the nav bar.
+  * While on any page of the site:
+    * I can log out of my account and be redirected to the login/signup splash page.
 
 
 ## Profile
