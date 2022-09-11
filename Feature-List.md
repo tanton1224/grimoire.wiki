@@ -20,12 +20,13 @@ Grimoire, a spell card deck-editor, is a website for anyone who has ever lost tr
 * Logged in users can create new decks
 * Logged in users can edit and delete their own decks
 
-## 5. Friends
+
+# Bonus Features (yet to be implemented):
+
+## Friends
 * Logged in users can become friends with other users by sending them a friend request
 * Logged in users can accept friend requests from other users
 
-
-# Bonus Features (yet to be implemented):
 ## Likes/Ratings on Homebrew Cards
 * This would allow users to rate/like the homebrew cards created by other users.
 * This would be displayed in a separate homebrew cards page, which could then be sorted by popularity
